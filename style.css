@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background:linear-gradient(to right,#3333ff,#ff3333,#3331fa) ;
+    background-size: 200%;
+    animation: imam 6s infinite alternate;
+}
+@keyframes imam {
+    0%{
+        background-position: 0% 100%;
+    }
+    50%{
+        background-position: 100%;
+    }
+     100%{
+        background-position: 0% 100%;
+    }
+}
+#secret{
+   width: 300px;
+   padding: 20px 30px;
+   border-radius: 10px;
+   font-size: 20px;
+   border: none;
+   background-color: rgb(5, 32, 4);
+   color: #bebebe;
+   outline: none;
+}
+div{
+    position: relative;
+}
+label i{
+    font-size: 20px;
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+}
+ #check{
+    appearance: none;
+ }
